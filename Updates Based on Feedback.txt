@@ -1,0 +1,25 @@
+							Updates Based on Feedback
+						      *****************************
+----------------------------------------------------------------------------------------------------------------------------------------
+PART 2
+******
+
+1. The container within the Issues class has been removed.
+
+2. A folder is now created in the users downloads to ensure the attachments can be found.
+
+3. Adding to this, the location of where the attachments are saved is also displayed to the user to find them.
+
+4. Logos and icons have been included for each frame.
+
+5. The application will now close completely when clicking the big red X.
+
+6. Every time a new form is opened, the old one is now hidden using .Hide(). This is because I have upgraded the .NET version to the latest one and the app will not run if I use .Close() for some reason. I will attempt to fix it for the final part.
+----------------------------------------------------------------------------------------------------------------------------------------
+PART 3
+******
+
+1. Recommendations on the Events and Announcements Form are now randomized to ensure that even if the most-frequently searched category is the determining factor, by randomizing the previously-searched categories, each time a user clicks the search button, a different recommendation would be made, but still based on their previous queries.
+ 
+2.Login was removed due to it not being necessary.
+----------------------------------------------------------------------------------------------------------------------------------------
