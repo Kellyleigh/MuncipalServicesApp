@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuncipalServicesApp_ST10088764_PROG7312", "MuncipalServicesApp_ST10088764_PROG7312\MuncipalServicesApp_ST10088764_PROG7312.csproj", "{C9477A2B-E6CC-4149-8302-26D94B37FEBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9477A2B-E6CC-4149-8302-26D94B37FEBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9477A2B-E6CC-4149-8302-26D94B37FEBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9477A2B-E6CC-4149-8302-26D94B37FEBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9477A2B-E6CC-4149-8302-26D94B37FEBA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EFEB0E4E-8FF1-4343-A9B7-7559CFE26790}
+	EndGlobalSection
+EndGlobal

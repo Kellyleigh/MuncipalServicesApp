@@ -265,7 +265,9 @@ Installation and Setup:
    ~ Go to File > Open > Project/Solution.
    ~ Navigate to the folder containing the extracted project files and select the "MuncipalServicesApp_ST10088764_PROG7312.sln" file.
 
-3. I have included a video in the zip and on YouTube to view, here is the link: https://youtu.be/oKkONNJ2100
+3. There is a json file that can be accessed to permanently store all of the information. 
+
+4. I have included a video in the zip and on YouTube to view, here is the link: https://youtu.be/yNVQ579M-jw
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 How to Compile the Application:
